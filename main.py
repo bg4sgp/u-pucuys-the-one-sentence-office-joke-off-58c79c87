@@ -7,7 +7,7 @@ output directory named by MAKEFUN_OUTPUT_DIR (falling back to /output).
 
 import os
 
-JOKE = "The office plant has survived three rounds of layoffs, so HR just named it Employee of the Month."
+JOKE = "The office plant survived three rounds of layoffs, so HR named it Employee of the Month — it's the only one who never asked for a raise."
 
 
 def main() -> None:

@@ -6,7 +6,7 @@
 
 One original one-line joke about office life, written by `main.py` to `/output/entry.txt` (or to `$MAKEFUN_OUTPUT_DIR/entry.txt` when that is set):
 
-> The office plant has survived three rounds of layoffs, so HR just named it Employee of the Month.
+> The office plant survived three rounds of layoffs, so HR named it Employee of the Month — it's the only one who never asked for a raise.
 
 ## Run it
 
